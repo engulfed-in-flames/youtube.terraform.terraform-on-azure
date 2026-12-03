@@ -14,9 +14,9 @@ Master Terraform on Azure, from the basics to advanced use.
 
 ## Progress
 
-- [ ] Day 01:
-- [ ] Day 02:
-- [ ] Day 03:
+- [x] Day 01: What is Infrastruc as Code (IaC)
+- [x] Day 02: Terraform Azure Provider Explained
+- [x] Day 03: Create an Azure Storage Account
 - [ ] Day 04:
 - [ ] Day 05:
 - [ ] Day 06:
