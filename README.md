@@ -19,7 +19,7 @@ Master Terraform on Azure, from the basics to advanced use.
 - [x] Day 03: Create an Azure Storage Account
 - [x] Day 04: Terraform State File Management with Azure Storage
 - [x] Day 05: Terraform Variables
-- [ ] Day 06:
+- [x] Day 06: Azure Terraform Project Structure Best Practices
 - [ ] Day 07:
 - [ ] Day 08:
 - [ ] Day 09:
