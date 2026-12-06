@@ -21,7 +21,7 @@ Master Terraform on Azure, from the basics to advanced use.
 - [x] Day 05: Terraform Variables
 - [x] Day 06: Azure Terraform Project Structure Best Practices
 - [x] Day 07: Azure Terraform Type Constraints Explained
-- [ ] Day 08:
+- [x] Day 08: Azure Terraform Meta Arguments Explained
 - [ ] Day 09:
 - [ ] Day 10:
 - [ ] Day 11:
