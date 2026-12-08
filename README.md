@@ -28,7 +28,7 @@ Master Terraform on Azure, from the basics to advanced use.
 - [x] Day 12: Azure Functions 2
 - [x] Day 13: Azure Terraform Data Source Explained
 - [x] Day 14: How to Build Production-Grade Azure Infrastructure with Terraform
-- [ ] Day 15:
+- [x] Day 15: Azure VNET Peering
 - [ ] Day 16:
 - [ ] Day 17:
 - [ ] Day 18:
